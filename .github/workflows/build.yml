@@ -1,4 +1,3 @@
-
 name: Build GD Hacker Menu
 
 on:
@@ -20,7 +19,8 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
-          sdk: given
+          sdk: latest
+          combine: true
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

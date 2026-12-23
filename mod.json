@@ -1,0 +1,11 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "artisdomnis-glitch.gd-hacker-menu",
+  "name": "GD Hacker Menu",
+  "version": "v1.0.0",
+  "developer": "artisdomnis-glitch",
+  "description": "A customizable hacker menu for Geometry Dash."
+}
